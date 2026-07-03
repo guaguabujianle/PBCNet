@@ -146,8 +146,6 @@ You can monitor TensorBoard logs with:
 tensorboard --logdir tsboardx
 ```
 
-Note: `main.py` currently sets `CUDA_VISIBLE_DEVICES = "1"` near the top of the file. Change this value if you want to use a different GPU, or remove it to let PyTorch use the default visible CUDA device.
-
 ## Pretrained Checkpoint
 
 The trained model used to verify the reported performance is available from Zenodo:
